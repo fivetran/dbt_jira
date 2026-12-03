@@ -1,5 +1,5 @@
 name: 'jira'
-version: '1.11.0'
+version: '1.12.0'
 config-version: 2
 require-dbt-version: [">=1.10.0", "<3.0.0"]
 
@@ -37,7 +37,7 @@ models:
       # must be a view or table (not ephemeral) since int_jira__issue_users
       # introspects its columns via the dbt_utils.star macro
       int_jira__issue_type_parents:
-        +materialized: view
+        +materialized: "{{ 'table' if target.type == 'lakecompute' else 'view' }}"
     staging:
-      +materialized: view
+      +materialized: "{{ 'table' if target.type == 'lakecompute' else 'view' }}"
       +schema: jira_source
