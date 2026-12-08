@@ -2,16 +2,20 @@ version: 1.11.1
 pr_number: 208
 schema_data_changes:
   entries:
-    - models:
-        - jira__project_enhanced
-        - jira__user_enhanced
-      change_type: Changed data
-      old: Median metrics are computed across all unioned sources for a given `project_id` or `user_id`.
-      new: Median metrics are computed per `source_relation`.
-      is_breaking: false
-      notes: Fixes incorrect `median_*_seconds` and `median_*_days` values when you union multiple Jira connections and the same `project_id` or `user_id` exists in more than one source. Postgres results and single-source results are unchanged.
+  - models:
+    - jira__project_enhanced
+    - jira__user_enhanced
+    change_type: Changed data
+    old: Median metrics are computed across all unioned sources for a given `project_id`
+      or `user_id`.
+    new: Median metrics are computed per `source_relation`.
+    is_breaking: false
+    notes: Fixes incorrect `median_*_seconds` and `median_*_days` values when you
+      union multiple Jira connections and the same `project_id` or `user_id` exists
+      in more than one source. Postgres results and single-source results are unchanged.
 contributors:
-  - name: Bishop Kammeraad
-    github_handle: porkedchop
-    contribution: Fixed the median metric partitioning.
-    pr_number: 197
+- name: Bishop Kammeraad
+  github_handle: porkedchop
+  contribution: Fixed the median metric partitioning.
+  pr_number: 197
+date: '2026-12-08'
