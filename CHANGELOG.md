@@ -10,7 +10,7 @@
 | jira__project_enhanced<br>jira__user_enhanced | Changed data | Median metrics are computed across all unioned sources for a given `project_id` or `user_id`. | Median metrics are computed per `source_relation`. | Fixes incorrect `median_*_seconds` and `median_*_days` values when you union multiple Jira connections and the same `project_id` or `user_id` exists in more than one source. Postgres results and single-source results are unchanged. |
 
 ## Contributors
-- [@porkedchop](https://github.com/porkedchop) ([PR #197](https://github.com/fivetran/dbt_jira/pull/197)) — Bishop Kammeraad: Fixed the median metric partitioning.
+- [@porkedchop](https://github.com/porkedchop) ([PR #197](https://github.com/fivetran/dbt_jira/pull/197))
 
 # dbt_jira v1.11.0
 
