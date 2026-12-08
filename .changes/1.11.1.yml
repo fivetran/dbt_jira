@@ -14,8 +14,6 @@ schema_data_changes:
       union multiple Jira connections and the same `project_id` or `user_id` exists
       in more than one source. Postgres results and single-source results are unchanged.
 contributors:
-- name: Bishop Kammeraad
-  github_handle: porkedchop
-  contribution: Fixed the median metric partitioning.
+- github_handle: porkedchop
   pr_number: 197
 date: '2026-12-08'
