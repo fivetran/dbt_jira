@@ -5,7 +5,7 @@
             if target.type not in ('spark', 'databricks', 'duckdb') else ['valid_starting_at_week'],
         cluster_by = ['valid_starting_at_week'],
         unique_key='issue_day_id',
-        incremental_strategy = 'insert_overwrite' if target.type in ('bigquery', 'databricks', 'spark', 'lakecompute') else 'delete+insert',
+        incremental_strategy = 'insert_overwrite' if target.type in ('bigquery', 'databricks', 'spark') else 'delete+insert',
         file_format='delta'
     )
 }}
