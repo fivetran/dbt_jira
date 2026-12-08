@@ -1,3 +1,17 @@
+# dbt_jira v1.11.1
+
+[PR #208](https://github.com/fivetran/dbt_jira/pull/208) includes the following updates:
+
+## Schema/Data Change
+**1 total change • 0 possible breaking changes**
+
+| Data Model(s) | Change type | Old | New | Notes |
+| ------------- | ----------- | --- | --- | ----- |
+| jira__project_enhanced<br>jira__user_enhanced | Changed data | Median metrics are computed across all unioned sources for a given `project_id` or `user_id`. | Median metrics are computed per `source_relation`. | Fixes incorrect `median_*_seconds` and `median_*_days` values when you union multiple Jira connections and the same `project_id` or `user_id` exists in more than one source. Postgres results and single-source results are unchanged. |
+
+## Contributors
+- [@porkedchop](https://github.com/porkedchop) ([PR #197](https://github.com/fivetran/dbt_jira/pull/197))
+
 # dbt_jira v1.11.0
 
 [PR #204](https://github.com/fivetran/dbt_jira/pull/204) and [PR #205](https://github.com/fivetran/dbt_jira/pull/205) include the following updates:
