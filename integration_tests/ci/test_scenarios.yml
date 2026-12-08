@@ -14,6 +14,7 @@ schema_variable_name: "jira_schema"
 include_databricks_sql: true
 include_sqlserver: false
 include_duckdb: true
+include_lakecompute: true
 include_dbt_v2_strict: true
 
 include_dbt_compile: true
@@ -21,7 +22,7 @@ include_dbt_compile: true
 # dbt v2 runs only on these warehouses until upstream dbt bugs are fixed:
 # - databricks: duplicate partition column breaks int_jira__field_history_scd's full refresh (GA-1044229, dbt-labs/dbt#14264)
 # - redshift: view rebuilds fail on the second run (GA-1044262, dbt-labs/dbt#14082)
-dbt_v2_warehouses: ["snowflake", "bigquery", "duckdb"]
+dbt_v2_warehouses: ["snowflake", "bigquery", "duckdb", "lakecompute"]
 
 test_scenarios:
   - name: "Default"
