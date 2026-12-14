@@ -1,3 +1,5 @@
+{{ config(enabled=var('ctxt__using_jira', true)) }}
+
 {{
     fivetran_utils.union_connections(
         connection_dictionary='jira_sources',

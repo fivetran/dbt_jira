@@ -1,3 +1,5 @@
+{{ config(enabled=var('ctxt__using_jira', true)) }}
+
 with base as (
 
     select * 

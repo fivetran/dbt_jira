@@ -1,4 +1,4 @@
-{{ config(enabled=var('jira_using_priorities', True)) }}
+{{ config(enabled=var('ctxt__using_jira', true) and var('jira_using_priorities', True)) }}
 
 with base as (
 
