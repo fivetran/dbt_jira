@@ -1,4 +1,4 @@
-{{ config(enabled=var('jira__run_non_context_models', true)) }}
+{{ config(enabled=var('ctxt__using_jira', true) and var('ctxt__jira_run_all_models', true)) }}
 
 -- just grabs user attributes for issue assignees and reporters 
 

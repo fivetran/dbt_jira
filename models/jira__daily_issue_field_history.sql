@@ -1,6 +1,6 @@
 {{
     config(
-        enabled=var('jira__run_non_context_models', true),
+        enabled=var('ctxt__using_jira', true) and var('ctxt__jira_run_all_models', true),
         materialized='incremental' if jira_is_incremental_compatible() else 'table',
         partition_by = {'field': 'date_week', 'data_type': 'date'}
             if target.type not in ('spark', 'databricks', 'duckdb') else ['date_week'],

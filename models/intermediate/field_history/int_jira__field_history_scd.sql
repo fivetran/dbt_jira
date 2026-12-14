@@ -1,4 +1,4 @@
-{{ config( enabled=var('jira__run_non_context_models', true), materialized='table') }}
+{{ config( enabled=var('ctxt__using_jira', true) and var('ctxt__jira_run_all_models', true), materialized='table') }}
 
 {%- set issue_columns = adapter.get_columns_in_relation(ref('int_jira__pivot_daily_field_history')) -%}
 

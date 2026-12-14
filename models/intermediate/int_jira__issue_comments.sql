@@ -1,4 +1,4 @@
-{{ config(enabled=var('jira__run_non_context_models', true) and var('jira_include_comments', True)) }}
+{{ config(enabled=var('ctxt__using_jira', true) and var('ctxt__jira_run_all_models', true) and var('jira_include_comments', True)) }}
 
 {% set comment_render = "cast(comment.created_at as " ~ dbt.type_string() ~ ") || '  -  ' || jira_user.user_display_name || ':  ' || comment.body" %}
 

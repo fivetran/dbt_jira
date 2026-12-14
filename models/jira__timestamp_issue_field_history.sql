@@ -1,4 +1,4 @@
-{{ config(enabled=var('jira__run_non_context_models', true)) }}
+{{ config(enabled=var('ctxt__using_jira', true) and var('ctxt__jira_run_all_models', true)) }}
 
 {%- set custom_columns = [] -%}
 {%- set _issue_field_history_columns = var('issue_field_history_columns', []) | map('lower') | list -%}

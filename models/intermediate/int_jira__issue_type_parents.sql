@@ -1,4 +1,4 @@
-{{ config(enabled=var('jira__run_non_context_models', true)) }}
+{{ config(enabled=var('ctxt__using_jira', true) and var('ctxt__jira_run_all_models', true)) }}
 
 -- must stay materialized as a view or table (not ephemeral) since int_jira__issue_users
 -- introspects its columns via the `dbt_utils.star` macro, which requires a database relation

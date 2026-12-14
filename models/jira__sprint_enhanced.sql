@@ -1,4 +1,4 @@
-{{ config(enabled=var('jira__run_non_context_models', true) and var('jira_using_sprints', True)) }}
+{{ config(enabled=var('ctxt__using_jira', true) and var('ctxt__jira_run_all_models', true) and var('jira_using_sprints', True)) }}
 
 {% set using_teams = var('jira_using_teams', True) and var('jira_sprint_enhanced_include_teams', True) %}
 {% set issue_field_history_columns = var('issue_field_history_columns', []) | map('lower') | list %}
