@@ -1,3 +1,5 @@
+{{ config(enabled=var('jira__run_non_context_models', true)) }}
+
 {%- set custom_columns = [] -%}
 {%- for col in var('issue_field_history_columns', []) -%}
     {%- set clean_col = dbt_utils.slugify(col) | replace(' ', '_') | lower -%}

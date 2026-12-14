@@ -1,3 +1,5 @@
+{{ config(enabled=var('jira__run_non_context_models', true)) }}
+
 with status_changes_only as (
 
   select

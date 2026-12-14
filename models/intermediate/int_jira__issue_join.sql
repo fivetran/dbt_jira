@@ -1,5 +1,6 @@
 {{
     config(
+        enabled=var('jira__run_non_context_models', true),
         materialized = 'table'
     )
 }}

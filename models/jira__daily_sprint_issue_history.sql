@@ -1,6 +1,6 @@
 {{
     config(
-        enabled=var('jira_using_sprints', True),
+        enabled=var('jira__run_non_context_models', true) and var('jira_using_sprints', True),
         materialized='table',
         partition_by={'field': 'date_week', 'data_type': 'date'}
             if target.type not in ('spark', 'databricks', 'duckdb') else ['date_week']

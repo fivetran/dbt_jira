@@ -1,3 +1,5 @@
+{{ config(enabled=var('jira__run_non_context_models', true)) }}
+
 -- issue-epic relationships are either captured via the issue's parent_issue_id (next-gen projects)
 -- or through the 'Epic Link' field (classic projects)
 with epic_field_history as (

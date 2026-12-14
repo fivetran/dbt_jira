@@ -1,3 +1,5 @@
+{{ config(enabled=var('jira__run_non_context_models', true)) }}
+
 with spine as (
 
     -- depends_on: {{ ref('stg_jira__issue') }}

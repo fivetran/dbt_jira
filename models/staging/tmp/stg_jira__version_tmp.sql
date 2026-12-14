@@ -1,4 +1,4 @@
-{{ config(enabled=var('jira_using_versions', True)) }}
+{{ config(enabled=var('jira__run_non_context_models', true) and var('jira_using_versions', True)) }}
 
 {{
     fivetran_utils.union_connections(

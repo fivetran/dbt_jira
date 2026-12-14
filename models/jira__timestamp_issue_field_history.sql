@@ -1,3 +1,5 @@
+{{ config(enabled=var('jira__run_non_context_models', true)) }}
+
 {%- set custom_columns = [] -%}
 {%- set _issue_field_history_columns = var('issue_field_history_columns', []) | map('lower') | list -%}
 {%- set include_story_points = 'story points' in _issue_field_history_columns -%}

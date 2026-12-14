@@ -1,3 +1,5 @@
+{{ config(enabled=var('jira__run_non_context_models', true)) }}
+
 -- just grabs user attributes for issue assignees and reporters 
 
 with issue as (
